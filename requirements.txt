@@ -1,0 +1,8 @@
+cadquery>=2.4
+numpy
+shapely
+trimesh
+manifold3d
+matplotlib
+openpyxl
+pandas
